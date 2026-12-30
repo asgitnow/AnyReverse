@@ -40,6 +40,16 @@ AnyReverse/
 - [morluto/rea](https://github.com/morluto/rea) — Reverse Engineer Anything（格式与运行时解析文档）
 - [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) — 安全任务技能路由包（工具链与实战案例记录）
 
+## 本地 Skill 安装（全局技能菜单）
+
+全局技能目录支持 Windows 目录联接（junction，无需管理员），把本仓库映射进去即可：改仓库即时生效，无需复制。
+
+```powershell
+New-Item -ItemType Junction -Path "$env:USERPROFILE\.agents\skills\anyreverse" -Target "<本仓库绝对路径>"
+```
+
+`SKILL.md` 提供技能入口，全局 skill 菜单即可见 `anyreverse`；本机实际映射见 `installed/README.md`（已忽略）。
+
 ## 许可证
 
 本项目文档采用 [MIT License](LICENSE)；所引用第三方工具与项目各遵其原许可证。
