@@ -17,3 +17,4 @@
 | [14-delphi-rtti-dfm.md](14-delphi-rtti-dfm.md) | DelphiHelper VMT/RTTI/DFM、EP Finder、IDR KB、idr-cli 19 步与导出 |
 | [15-vb6-vblens.md](15-vb6-vblens.md) | VBLens/vb6dec 闭环、VB6 CryptoAPI UTF-16LE 原语、多路径授权状态字 |
 | [16-excel-dna-xll.md](16-excel-dna-xll.md) | Excel-DNA XLL 授权链、SHA256→AES-256-CBC 派生、防回拨时间与异步复检 |
+| [17-dotnet-reactor.md](17-dotnet-reactor.md) | .NET Reactor 结构统计、necrobit/Harmony 边界、AppDomainManager 注入、行为锚点与 WPF 清洗 |

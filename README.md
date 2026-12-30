@@ -12,7 +12,7 @@ AnyReverse/
 ├── installed/      # 本机路径与 agent 接入配置（是否已装只看这里；.gitignore 忽略）
 │   ├── paths.md
 │   └── mcp-config.md
-├── methods/        # 工具用法与具体稀疏操作（16 篇）
+├── methods/        # 工具用法与具体稀疏操作（17 篇）
 └── dist/           # 二进制投放区（.gitignore 忽略）
 ```
 

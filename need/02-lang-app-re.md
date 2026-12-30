@@ -7,6 +7,8 @@
 | **.NET / C#** | **ilspycmd** | 开源 · [ILSpy](https://github.com/icsharpcode/ILSpy) | **反编译导出优先**：`-p -o` 产出可编译工程（BAML 自动转 XAML Page）、`-il` 看 IL、`--resource` 提资源 |
 | .NET / C# | **dnSpyEx** | 开源 · [dnSpyEx](https://github.com/dnSpyEx/dnSpy) | **修改 IL/源码并直接编译落盘**：配置进 agent；`dnSpy.Console.exe` 无头 |
 | .NET / C# | **OldRod（asgitnow 修复版）** | 开源 · [asgitnow/OldRod](https://github.com/asgitnow/OldRod)（GPLv3） | KoiVM（ConfuserEx 虚拟化插件）反虚拟化：读出 Koi 流、恢复 IL 并重编译为 CIL；支持 `--config` 常量映射覆盖、无控制台与类型推断容错 |
+| .NET / C# | **Krypton（krypton-devirtualizer）** | 开源 · [dawwinci/krypton-devirtualizer](https://github.com/dawwinci/krypton-devirtualizer) | .NET Reactor 反虚拟化：`Krypton.exe <input> --no-pause`，`Krypton.Runner.exe` 为同目录隔离 net48 沙箱宿主 |
+| .NET / C# | **Harmony（0Harmony）** | 开源 · [pardeike/Harmony](https://github.com/pardeike/Harmony) | 托管运行时 prefix/postfix 补丁；与 AppDomainManager config 注入配合，无需修改目标 exe |
 | .NET / C# | de4dot、dotnet-ildasm | 开源 · [de4dot](https://github.com/de4dot/de4dot)、ILSpy | 脱混淆、IL 反汇编；先 de4dot 再交 ilspycmd |
 | **JS / Electron** | **jsc2js（patched d8 按 V8 版本分目录）+ View8** | 开源 · [jsc2js](https://github.com/xqy2006/jsc2js)、[View8](https://github.com/suleram/View8) | Bytenode `.jsc` 静态反汇编 → 近似 JS、等长字节码补丁；见 [02-jsc-bytenode.md](../methods/02-jsc-bytenode.md) |
 | JS / Electron | [webcrack](https://github.com/j4k0xb/webcrack)、[@electron/asar](https://github.com/electron/asar) | 开源 | JS 反混淆/打包还原、asar 解包重打包 |
