@@ -14,7 +14,7 @@
 | **Rust** | 字符串/xref + IDA/Ghidra Rust 插件 | 开源/商业 | panic 字符串、`rust_begin_unwind`、crate 路径线索；泛型实例化与异步状态机分析 |
 | **Python** | `marshal` / `dis`、[pyinstxtractor](https://github.com/extremecoders-re/pyinstxtractor)、[Pyarmor 1shot](https://github.com/Lil-House/Pyarmor-Static-Unpack-1shot) | 开源 / 内置 | `.pyc` 反汇编与常量提取；PyInstaller 解包；Pyarmor 8/9 静态脱壳（不执行） |
 | **Delphi / Borland** | **DelphiHelper** | 开源 · [eset/DelphiHelper](https://github.com/eset/DelphiHelper)（BSD-2-Clause） | IDA 插件：VMT/RTTI 解析、DFM Form Viewer、EP Finder、IDR KB 加载；配置进 IDA |
-| Delphi / Borland | **IDR / idr-cli** | 开源 · [crypto2011/IDR](https://github.com/crypto2011/IDR)、[IDR64](https://github.com/crypto2011/IDR64)（MIT） | 19 步分析流水线，导出 `.lst`/`.idc`/`.pas`/`.idp`；依赖 `syskb*.bin` / `kb*.7z` 知识库 |
+| Delphi / Borland | **IDR / idr-cli** | 开源 · [crypto2011/IDR](https://github.com/crypto2011/IDR)、[IDR64](https://github.com/crypto2011/IDR64)（MIT） | 19 步分析流水线，导出 `.lst`/`.idc`/`.pas`/`.idp`；依赖 `syskb*.bin` / `kb*.7z` 知识库；上游无预编译，**预编译包见有预编译的 fork [asgitnow/idr-cli](https://github.com/asgitnow/idr-cli)** Releases（含 `syskb*.bin`） |
 | **Visual Basic 5/6** | **VBLens** | 开源 · [SoWhatNaniv/VBLens](https://github.com/SoWhatNaniv/VBLens)（MIT） | VB5/6 只读反编译、代码搜索、过程/对象/xref、工程导出；配置进 agent |
 | VB6 | **vb6dec** | 开源 · [teepean/vb6decompiler](https://github.com/teepean/vb6decompiler)（GPLv3） | VB6 原生代码反编译为可编译 `.vbp` 工程；依赖 VB6 `VB6.OLB` 等文件 |
 | **JVM / Android** | [jadx](https://github.com/skylot/jadx)、[apktool](https://github.com/iBotPeaches/Apktool)、[Frida](https://github.com/frida/frida)、adb/apksigner | 开源 / 官方 | DEX 反编译、资源解码重打包、动态插桩、设备与签名验证 |
